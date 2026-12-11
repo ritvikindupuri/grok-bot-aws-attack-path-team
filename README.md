@@ -2,6 +2,9 @@
 
 A team of Grok Bot agents that maps real attack paths in an AWS account every day, chains how an attacker could move, and ranks recommended fixes — all read-only, with the owner approving every change.
 
+**Technical documentation:** [AWS Attack Paths Technical Documentation (PDF)](docs/AWS_Attack_Paths_Technical_Documentation.pdf).
+
+
 ## Project description
 
 An AWS account accumulates footholds: long-lived admin keys with no MFA, federation roles that trust the wrong audience, open security groups, public API stages, buckets that look private until a trust policy lets someone in. Checking that by hand means paging through IAM, CloudTrail, GuardDuty, Security Hub, S3, EC2, Lambda, API Gateway, RDS, and KMS and then connecting the dots. Miss one link and the path stays live.
